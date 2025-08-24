@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Green Flags ng Poligamiya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .commandments {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .commandment {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .commandment:hover {
+            transform: translateY(-5px);
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .commandment-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-right: 15px;
+            display: inline-block;
+            width: 50px;
+            text-align: center;
+        }
+
+        .commandment-text {
+            display: inline-block;
+            vertical-align: middle;
+            font-size: 1.1rem;
+            line-height: 1.4;
+        }
+
+        .summary-section {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .summary-section:hover {
+            transform: translateY(-5px);
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .emoji-note {
+            margin-top: 20px;
+            text-align: center;
+            font-style: italic;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐠 Mga Green Flags ng Poligamiya</h1>
+        <p class="subtitle">Paghanap ng Tamang Tao sa Maraming Isda sa Dagat</p>
+
+        <div class="commandments">
+            <div class="commandment" onclick="speakCommandment(1)">
+                <span class="commandment-number">1.</span>
+                <span class="commandment-text">Magpakita ng katotohanan tungkol sa iyong kasaysayan ng relasyon 📜</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(2)">
+                <span class="commandment-number">2.</span>
+                <span class="commandment-text">Respetuhin ang indibidwal na hangganan at pangangailangan 🚧</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(3)">
+                <span class="commandment-number">3.</span>
+                <span class="commandment-text">Ipakita ang pantay na komitmento sa lahat ng kasama 💍</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(4)">
+                <span class="commandment-number">4.</span>
+                <span class="commandment-text">Komunikahin nang bukas kung walang lihim 🗣️</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(5)">
+                <span class="commandment-number">5.</span>
+                <span class="commandment-text">I-prioritize ang emosyonal na seguridad para sa lahat 🛡️</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(6)">
+                <span class="commandment-number">6.</span>
+                <span class="commandment-text">Gawin ng panahon para sa bawat kasama nang pantay ⏳</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(7)">
+                <span class="commandment-number">7.</span>
+                <span class="commandment-text">Suportahan ang personal na paglago ng lahat 🌱</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(8)">
+                <span class="commandment-number">8.</span>
+                <span class="commandment-text">Tratuhin ang mga konflikto nang patas at konstruktibo ⚖️</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(9)">
+                <span class="commandment-number">9.</span>
+                <span class="commandment-text">Panatilihin ang malusog na independensiya para sa lahat 🕊️</span>
+            </div>
+            
+            <div class="commandment" onclick="speakCommandment(10)">
+                <span class="commandment-number">10.</span>
+                <span class="commandment-text">Gumamit ng radikal na katotohanan palagi 🔍</span>
+            </div>
+        </div>
+
+        <div class="summary-section" onclick="speakSummary()">
+            <p><strong>💡 Kasanayan:</strong> Sa poligamiya, kasama ang mga green flag ang pagiging tapat, pantay na komitmento, bukas na komunikasyon, at mutual na respeto. Kilalanin ang mga senyas na ito upang bumuo ng malusog na relasyon sa maraming kasama.</p>
+        </div>
+
+        <div class="emoji-note">
+            I-click ang anumang emoji para marinig ang mga mensahe!
+        </div>
+    </div>
+
+    <script>
+        // Commandment texts
+        const commandments = [
+            "Magpakita ng katotohanan tungkol sa iyong kasaysayan ng relasyon 📜",
+            "Respetuhin ang indibidwal na hangganan at pangangailangan 🚧",
+            "Ipakita ang pantay na komitmento sa lahat ng kasama 💍",
+            "Komunikahin nang bukas kung walang lihim 🗣️",
+            "I-prioritize ang emosyonal na seguridad para sa lahat 🛡️",
+            "Gawin ng panahon para sa bawat kasama nang pantay ⏳",
+            "Suportahan ang personal na paglago ng lahat 🌱",
+            "Tratuhin ang mga konflikto nang patas at konstruktibo ⚖️",
+            "Panatilihin ang malusog na independensiya para sa lahat 🕊️",
+            "Gumamit ng radikal na katotohanan palagi 🔍"
+        ];
+
+        // Emoji responses
+        const emojiResponses = [
+            "Wag kang tanga! Ang pagiging tapat ay nagbubuklod ng tiwala.",
+            "Respeto ang susi! Ang hangganan ay mahalaga.",
+            "Pantay na komitmento ang tunay na pagmamahal.",
+            "Walang lihim! Ang bukas na komunikasyon ay nakakabuti.",
+            "Seguridad muna! Lahat ay nararapat ng kapayapaan.",
+            "Oras para sa bawat isa! Ipakita mo ang pagmamahal.",
+            "Paglago nang sama-sama! Magtulungan kayo.",
+            "Tapos na ang away! Tratuhin nang maayos ang mga problema.",
+            "Malaya pero may takot! Panatilihin ang sariling identidad.",
+            "Katotohanan palagi! Hindi dapat may lihim."
+        ];
+
+        function speak(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Subokin ang iba't ibang tinig para sa pagkakaiba
+                const voices = speechSynthesis.getVoices();
+                if (voices.length > 0) {
+                    utterance.voice = voices[Math.floor(Math.random() * voices.length)];
+                }
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                alert("Sorry, hindi suportado ng iyong browser ang text-to-speech!");
+            }
+        }
+
+        function speakCommandment(index) {
+            speak(commandments[index - 1]);
+        }
+
+        function speakSummary() {
+            speak("Sa poligamiya, kasama ang mga green flag ang pagiging tapat, pantay na komitmento, bukas na komunikasyon, at mutual na respeto. Kilalanin ang mga senyas na ito upang bumuo ng malusog na relasyon sa maraming kasama.");
+        }
+
+        // Idagdag ang mga listener sa mga emoji
+        document.addEventListener('DOMContentLoaded', () => {
+            const emojis = document.querySelectorAll('.commandment-text');
+            emojis.forEach((emoji, index) => {
+                emoji.addEventListener('click', () => {
+                    speak(emojiResponses[index]);
+                });
+            });
+        });
+
+        // I-initialize ang speech synthesis
+        window.addEventListener('load', () => {
+            if ('speechSynthesis' in window) {
+                speechSynthesis.onvoiceschanged = () => {
+                    // Nakaload na ang mga tinig
+                };
+            }
+        });
+    </script>
+</body>
+</html>
